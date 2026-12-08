@@ -80,7 +80,7 @@ export const SPOTS: Spot[] = [
     id: "banialuka",
     name: "Banialuka",
     category: "bar",
-    description: "Escreve aqui uma frase tua sobre o sítio.",
+    description: "The bar to have loads of fun with your friends",
     latitude: 50.0638,
     longitude: 19.9348,
   },
